@@ -1,0 +1,7 @@
+numpy==2.4.6
+pandas==3.1.2
+pyarrow==26.0.1
+pymongo==4.20.2
+python-dotenv==1.2.4
+scikit-learn==1.9.1
+streamlit==1.68.0
