@@ -107,7 +107,7 @@ and select different preference profiles.
 
 ### Personalised Search
 
-![Search](docs/personalised_search.png)
+![Search](docs/personalized_search.png)
 
 ### Interactive Map
 
